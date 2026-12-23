@@ -1,0 +1,52 @@
+{
+  "spec": 2,
+  "name": "Blue Noir OLED",
+  "description": "Pure black OLED interface with subtle electric blue accents.",
+  "authors": [
+    {
+      "name": "Tscythee"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#000000", "#FFFFFF", "#000000"],
+    "BACKGROUND_SECONDARY": ["#020202", "#F5F5F5", "#000000"],
+    "BACKGROUND_TERTIARY": ["#030303", "#EEEEEE", "#010101"],
+    "BACKGROUND_FLOATING": ["#050505", "#FFFFFF", "#020202"],
+    "BACKGROUND_MODIFIER_HOVER": ["#080D14", "#E8F1FF", "#050A10"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#0B1420", "#DCEBFF", "#07101A"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#0A1728", "#D5E8FF", "#071321"],
+    "TEXT_NORMAL": ["#E6EAF0", "#172033", "#E6EAF0"],
+    "TEXT_MUTED": ["#626B78", "#64748B", "#626B78"],
+    "TEXT_LINK": ["#398BFF", "#2563EB", "#398BFF"],
+    "INTERACTIVE_NORMAL": ["#8994A3", "#334155", "#8994A3"],
+    "INTERACTIVE_HOVER": ["#FFFFFF", "#0F172A", "#FFFFFF"],
+    "INTERACTIVE_ACTIVE": ["#398BFF", "#2563EB", "#398BFF"],
+    "INTERACTIVE_MUTED": ["#353D49", "#94A3B8", "#353D49"],
+    "BRAND_500": ["#398BFF", "#2563EB", "#398BFF"],
+    "BRAND_560": ["#2878E8", "#1D4ED8", "#2878E8"],
+    "BRAND_600": ["#1D62C7", "#1E40AF", "#1D62C7"],
+    "BRAND_700": ["#174A96", "#1E3A8A", "#174A96"],
+    "HEADER_PRIMARY": ["#F0F3F8", "#0F172A", "#F0F3F8"],
+    "HEADER_SECONDARY": ["#778292", "#475569", "#778292"],
+    "BORDER_SUBTLE": ["#090C11", "#DCE3ED", "#070A0E"],
+    "BORDER_STRONG": ["#141B25", "#94A3B8", "#101722"],
+    "STATUS_POSITIVE": ["#22C55E", "#16A34A", "#22C55E"],
+    "STATUS_WARNING": ["#EAB308", "#CA8A04", "#EAB308"],
+    "STATUS_DANGER": ["#EF4444", "#DC2626", "#EF4444"]
+  },
+  "rawColors": {
+    "PRIMARY_500": "#398BFF",
+    "PRIMARY_600": "#2878E8",
+    "PRIMARY_700": "#1D62C7",
+    "BLACK_500": "#000000",
+    "WHITE_500": "#FFFFFF",
+    "BLUE_500": "#398BFF",
+    "BLUE_600": "#2878E8",
+    "BLUE_700": "#1D62C7",
+    "GREY_100": "#E6EAF0",
+    "GREY_300": "#8994A3",
+    "GREY_500": "#626B78",
+    "GREY_700": "#141B25",
+    "GREY_900": "#030303"
+  }
+}
